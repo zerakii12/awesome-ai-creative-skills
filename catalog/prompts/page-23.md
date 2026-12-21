@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Giant Cat Bathing Scene](../../prompts/afb21fc2c33d5318.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Glass Serum Unbox](../../prompts/9e48b2db21541e7c.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
 | [Glow-Up Transformation Whip](../../prompts/a6285f02a92dc19e.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
 | [Green-Screen Spec Reveal](../../prompts/6caa047f37b5f58a.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
@@ -83,6 +84,5 @@
 | [Sparkling Citrus Burst](../../prompts/7ec1cb1bf4777310.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
 | [Spider-Man Dad Baby Heartwarming Animation](../../prompts/078215f8bfa2751f.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Sunrise Pour-Over Ritual](../../prompts/25b333a7f3a2f755.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Superhuman Subway Fight Scene](../../prompts/af7eb795aeb2ebf1.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

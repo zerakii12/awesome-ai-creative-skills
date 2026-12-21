@@ -7,6 +7,7 @@
 | [多参考图编辑提示词 · 帮我写一个16:9写实摄影文生图提示词，中文，只给完整](../../prompts/6ad2401e97382d4f.md) | 图像生成与商业视觉 | AI-KSK/minimax-h3-image-prompts |
 | [15 秒产品需求单模板(通用,模型无关)](../../prompts/3d5495da649fcfec.md) | 广告与产品演示 | PDF / community |
 | [SaaS 发布片（抓真实素材）](../../prompts/d048e257764448e0.md) | 广告与产品演示 | joeseesun/opus-video-prompts |
+| [Seedance 陶瓷杯环绕镜头 / Ceramic mug orbit](../../prompts/ace-data-seedance-ceramic-mug-orbit.md) | 广告与产品演示 | AceDataCloud/Skills |
 | [reFresh 酸奶 20 秒卡点广告(完整工程级提示词)](../../prompts/29db43fdef3fe1a4.md) | 广告与产品演示 | PDF / community |
 | [一个 30 秒的 Opus 5 广告（致敬苹果《1984》）](../../prompts/a1e8fe068e3260aa.md) | 广告与产品演示 | joeseesun/opus-video-prompts |
 | [三段实拍剪一支咖啡广告 / A coffee spot from three clips](../../prompts/a99d8755e06b9660.md) | 广告与产品演示 | Fangx-AI/fx-promo |
@@ -83,6 +84,5 @@
 | [explainer · @AstroTheWizard · 618782](../../prompts/ee8630bdac852aa8.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @AylmerTH · 356252](../../prompts/63080758447aa85d.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @FalconG_J · 277506](../../prompts/f53bcc0569983e46.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @HenriToivar · 445215](../../prompts/b8d90d61410d77e6.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

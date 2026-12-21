@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [explainer · @HenriToivar · 445215](../../prompts/b8d90d61410d77e6.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @LinearUncle · 971663](../../prompts/b292b91e4a7841cf.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @Miguel07Code · 091611](../../prompts/6dfb43090e9b4cc2.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @NathanWilbanks_ · 981110](../../prompts/9403d9dae6d74686.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
@@ -83,6 +84,5 @@
 | [密码与通行密钥的区别](../../prompts/421353f4f7506875.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [导数概念的 Manim 动画课](../../prompts/54d42ad0609c34ff.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [把印尼历史排成动态图形](../../prompts/76e56af6d6740d0e.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [期权公式与跑酷并屏讲解](../../prompts/55b345c26397143b.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

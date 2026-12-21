@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [期权公式与跑酷并屏讲解](../../prompts/55b345c26397143b.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [甘特图关键路径讲解](../../prompts/1528eafcf6d0c904.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [用镜头实验室解释对焦](../../prompts/b9a92df4d19fe0b5.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [线稿风经济学讲解](../../prompts/930b86fdb22866dc.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
@@ -83,6 +84,5 @@
 | [Funny Ancient Chinese Flying Cloud Video Prompt](../../prompts/37edfbd08510e0c6.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Futuristic Neon Highway Racing Stunt](../../prompts/d6fa7bedc202011b.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Gadget Foam Cradle](../../prompts/7447377baa355f41.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Giant Cat Bathing Scene](../../prompts/afb21fc2c33d5318.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

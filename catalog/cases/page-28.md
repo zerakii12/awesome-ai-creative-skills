@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [从中文情歌到六幕 JS 动画](../../cases/5297ebace08a526e.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [代码合成的说唱单曲影像](../../cases/daf681df65484946.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [代码构成的机器人歌曲 MV](../../cases/13bf63805ff5e7bd.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [以 Tibo 之名：额度焦虑的木偶之歌](../../cases/be5587d1c0ad8c73.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
