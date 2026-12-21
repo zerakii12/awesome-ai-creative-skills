@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [几何战争风格的光网射击](../../cases/465d3ea916f45780.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [十五秒动态设计作品集](../../cases/a36757734d12c74a.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [十五秒动态设计演示](../../cases/109ade90ee9e2116.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [单次指令生成的动画实验](../../cases/7d12c484ae693b1f.md) | 短动效 | guanmo-ai/awesome-ai-motion |
@@ -83,6 +84,5 @@
 | [纯代码动态图形作品集](../../cases/f177ca5c6ffaac1d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [纸上小人的循环动画](../../cases/d138ea14de9b3849.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [线稿曝光与分层合成测试](../../cases/1fa73695e0eb88c9.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [茶杯、花朵与纸片动画](../../cases/3490139b9216e1fc.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

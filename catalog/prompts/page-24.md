@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Superhuman Subway Fight Scene](../../prompts/af7eb795aeb2ebf1.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Supernatural Basketball Gym Action Scene](../../prompts/b63f88f1a5e4b2a8.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Surreal Blue Window Art Video](../../prompts/43a829a86ec63f72.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Tactical Woman Crowd Fight Video](../../prompts/eadf22e759693790.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |

@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [AXIOM / REACTOR 机械动效](../../cases/73005e9949d4ad05.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [After Effects 多轮制作对照](../../cases/4ce691160c97fc87.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [AndrewOnXYZ：待核作品](../../cases/64e9c34757e1271f.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [Anidoodle：代码绘制与配乐样片](../../cases/5532659d5309e383.md) | 短动效 | guanmo-ai/awesome-ai-motion |
@@ -83,6 +84,5 @@
 | [代码生成的电影感测试片](../../cases/3040570be8c2cd37.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [代码绘制的自画像组曲](../../cases/d04318a219fd9a60.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [作品集 Work 区域转场](../../cases/a3802322795ff49d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [几何战争风格的光网射击](../../cases/465d3ea916f45780.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

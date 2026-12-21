@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [狗狗如何找到菌子](../../cases/1d9e0c5af9dd13b3.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [独立开发流程的等距信息图](../../cases/17892982646be799.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [狮子岩：斯里兰卡历史故事动画](../../cases/32f52daab941ccc0.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [猛禽 2 发动机：等轴测线框图解](../../cases/9d2d596460ace737.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
@@ -83,6 +84,5 @@
 | [365 笔油画过程动画](../../cases/13392eb4a3b7fa31.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [90 秒动效与原创钢琴](../../cases/bc9a86accf67a048.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [AI 视频的 After Effects 再加工](../../cases/7f8ed3fdc9da23f5.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [AXIOM / REACTOR 机械动效](../../cases/73005e9949d4ad05.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

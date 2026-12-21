@@ -49586,6 +49586,35 @@
   ],
   "prompts": [
     {
+      "repo": "AceDataCloud/Skills",
+      "title": "Seedance 陶瓷杯环绕镜头 / Ceramic mug orbit",
+      "text": "A white ceramic coffee mug on a glossy marble countertop with soft morning window light. The camera slowly orbits 360 degrees around the mug, steam gently rising.",
+      "category": "广告与产品演示",
+      "origin": "Ace Data Cloud 公开 API 实操指南",
+      "review": "公开原文，720p、16:9、5 秒，未重新付费生成。",
+      "sources": [
+        {
+          "repo": "AceDataCloud/Skills",
+          "url": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video/README.md#L50-L79",
+          "original_url": "https://platform.acedata.cloud/documents/seedance-videos-integration"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://cdn.acedata.cloud/assets/examples/seedance/036f24ed-a9b1-49b3-92c4-30049a3bc152-102bf9f98e35.mp4",
+          "type": "video",
+          "label": "Ace Data Cloud published clip",
+          "relationship": "Output in the same published request and response example",
+          "verification": "Publisher example; not independently reproduced"
+        }
+      ],
+      "id": "ace-data-seedance-ceramic-mug-orbit",
+      "models": [
+        "doubao-seedance-2-0-fast-260128"
+      ],
+      "text_status": "Exact prompt from the published request / 公开请求中的完整提示词"
+    },
+    {
       "repo": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
       "title": "🚀 Raycast Integration",
       "text": "A quote card with \"{argument name=\"quote\" default=\"Stay hungry, stay foolish\"}\"\nby {argument name=\"author\" default=\"Steve Jobs\"}",
@@ -119630,6 +119659,33 @@
     }
   ],
   "cases": [
+    {
+      "repo": "AceDataCloud/Skills",
+      "title": "Seedance 陶瓷杯五秒产品片 / Five-second ceramic mug shot",
+      "summary": "用提示词描述白色陶瓷杯、晨光、蒸汽和环绕运镜，发布示例为 Seedance 2.0 Fast 的 720p、16:9、5 秒视频。运行新任务需要 Ace Data Cloud 凭证，并按用量计费。",
+      "category": "广告与产品演示",
+      "source": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video/README.md#L50-L79",
+      "author": "Ace Data Cloud",
+      "prompt_status": "Exact upstream prompt, published sample / 来源提示词原文与公开成片",
+      "sources": [
+        {
+          "repo": "AceDataCloud/Skills",
+          "url": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video/README.md#L50-L79",
+          "original_url": "https://platform.acedata.cloud/documents/seedance-videos-integration"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://cdn.acedata.cloud/assets/examples/seedance/036f24ed-a9b1-49b3-92c4-30049a3bc152-102bf9f98e35.mp4",
+          "type": "video",
+          "label": "Ace Data Cloud published clip",
+          "relationship": "Output in the same published request and response example",
+          "verification": "Publisher example; not independently reproduced"
+        }
+      ],
+      "id": "ace-data-seedance-ceramic-mug-shot",
+      "prompt_id": "ace-data-seedance-ceramic-mug-orbit"
+    },
     {
       "repo": "chuspeeism/awesome-opus-5-5-videos",
       "title": "镜头演变的未来感动效",

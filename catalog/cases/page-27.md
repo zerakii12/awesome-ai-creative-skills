@@ -4,6 +4,7 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [茶杯、花朵与纸片动画](../../cases/3490139b9216e1fc.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [蓝色小球穿过热气球世界](../../cases/4c4d993eacb871f7.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [虚构企业的三维片尾标志](../../cases/f319e00c122a34c2.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [虚构游戏主机的开机标志](../../cases/064b46f58f4e0991.md) | 短动效 | guanmo-ai/awesome-ai-motion |
@@ -83,6 +84,5 @@
 | [Turn It Up Now 动态歌词](../../cases/58f74df96da595ef.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [Word Is Bond：威尼斯商人音乐改编](../../cases/d604d824b2541d6d.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [二十秒音乐短片](../../cases/3e983189e653b93f.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [从中文情歌到六幕 JS 动画](../../cases/5297ebace08a526e.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

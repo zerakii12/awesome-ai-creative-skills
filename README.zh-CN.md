@@ -4,7 +4,7 @@
 
 <p align="center">收录用 AI 做图片、三维场景和短片的方法。点开作品，就能找到对应的 Skill、提示词或源码。</p>
 
-<p align="center"><sub><a href="catalog/README.md">550 项目</a> · <a href="catalog/skills/README.md">896 Skills</a> · <a href="catalog/prompts/README.md">1,896 提示词</a> · <a href="catalog/cases/README.md">2,214 案例</a></sub></p>
+<p align="center"><sub><a href="catalog/README.md">550 项目</a> · <a href="catalog/skills/README.md">896 Skills</a> · <a href="catalog/prompts/README.md">1,897 提示词</a> · <a href="catalog/cases/README.md">2,215 案例</a></sub></p>
 
 <a id="astra-studio"></a>
 

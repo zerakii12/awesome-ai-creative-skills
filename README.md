@@ -4,7 +4,7 @@
 
 <p align="center">Discover AI art, 3D scenes and short films. Open a work to find its Skill, prompt or code.</p>
 
-<p align="center"><sub><a href="catalog/README.md">550 projects</a> · <a href="catalog/skills/README.md">896 Skills</a> · <a href="catalog/prompts/README.md">1,896 prompts</a> · <a href="catalog/cases/README.md">2,214 cases</a></sub></p>
+<p align="center"><sub><a href="catalog/README.md">550 projects</a> · <a href="catalog/skills/README.md">896 Skills</a> · <a href="catalog/prompts/README.md">1,897 prompts</a> · <a href="catalog/cases/README.md">2,215 cases</a></sub></p>
 
 <a id="astra-studio"></a>
 

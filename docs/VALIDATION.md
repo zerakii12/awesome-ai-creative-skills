@@ -2,9 +2,9 @@
 
 [Home / 首页](../README.md)
 
-Checked / 检查时间: 2026-12-16T06:52:50.847146+00:00
+Checked / 检查时间: 2026-12-21T09:23:07.633262+00:00
 
-- Local navigation links checked / 已检查本地链接: **42781**
+- Local navigation links checked / 已检查本地链接: **42790**
 - PDF main entries / PDF 正文条目: **45**
 - Appendix prompt files / 附录提示词文件: **18**
 - Structural / link / publication-hygiene errors: **0**
@@ -13,8 +13,8 @@ Checked / 检查时间: 2026-12-16T06:52:50.847146+00:00
 |---|---:|
 | projects | 550 |
 | skills | 896 |
-| prompts | 1896 |
-| cases | 2214 |
+| prompts | 1897 |
+| cases | 2215 |
 | guides | 12 |
 | templates | 25 |
 
